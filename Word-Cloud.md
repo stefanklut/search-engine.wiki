@@ -2,7 +2,8 @@
 1. The description of the requirement we were given
 2. How we implemented this part of the assignment
 3. Why we implemented it in this particular way
-4. Evaluation of the quality of the implementation
+4. Examples of what works, and what does not work (very well).
+5. Evaluation of the quality of the implementation
 
 #### 1. The description of the requirement we were given
 Do one of the following:
@@ -15,4 +16,6 @@ You can use several techniques to get rid of high frequency, but meaningless wor
 
 #### 3. Why we implemented it in this particular way
 
-#### 4. Evaluation of the quality of the implementation
+#### 4. Examples of what works, and what does not work (very well).
+
+#### 5. Evaluation of the quality of the implementation
