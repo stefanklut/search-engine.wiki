@@ -2,7 +2,8 @@
 1. The description of the requirement we were given
 2. How we implemented this part of the assignment
 3. Why we implemented it in this particular way
-4. Evaluation of the quality of the implementation
+4. Examples of what works, and what does not work (very well).
+5. Evaluation of the quality of the implementation
 
 #### 1. The description of the requirement we were given
 Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit.
@@ -15,5 +16,6 @@ After the search engine itself was up and running we needed to create a front-en
 We used elastic search partially because it was required. However, whilst using Elastic search we realized that it is in fact a very powerfull tool. Though getting a hang of how to programme with it posed us a challenge, it ended up being a rather handy tool.
 We chose to use Django because it was recommended to us by the TA. We found guideline steps on how to create a search engine using Django and managed to get it up and running with relatively few problems, these guideline steps were another reason to chose Django, since it would help to speed up the programming process.
 
+#### 4. Examples of what works, and what does not work (very well).
 
-#### 4. Evaluation of the quality of the implementation
+#### 5. Evaluation of the quality of the implementation
