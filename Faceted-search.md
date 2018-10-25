@@ -2,7 +2,8 @@
 1. The description of the requirement we were given
 2. How we implemented this part of the assignment
 3. Why we implemented it in this particular way
-4. Evaluation of the quality of the implementation
+4. Examples of what works, and what does not work (very well).
+5. Evaluation of the quality of the implementation
 
 #### 1. The description of the requirement we were given
 Provide Faceted Search next to the traditional list of results. For the "Reuters" collection, use the Category information as facet values.
@@ -20,5 +21,6 @@ SCHRIJF HIER OVER WAT JE MET DE INFO DOET IN EL_SEARCH!!!!!!!!!!!
 We chose for these specific options because they were within our data, and seemed intuitive to want to add a search requirement for. Since both elements are columns in our CSV file, it was also a faceted search that was achievable within the limited time we had.
 We decided to implement the buttons, the slider and the date search bar using HTML and CSS because that was the template we already used for the initial search bar. HTML and CSS combined had enough possibilities to add these features within it.
 
+#### 4. Examples of what works, and what does not work (very well).
 
-#### 4. Evaluation of the quality of the implementation
+#### 5. Evaluation of the quality of the implementation
