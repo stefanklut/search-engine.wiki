@@ -8,9 +8,12 @@
 Search as we know it from Google. Give a result page (SERP), with links to the documents and some description of each hit.
 
 #### 2. How we implemented this part of the assignment
-
+For this requirement we turned to elastic search, which is a tool that should make building a complex and powerfull search engine a little bit easier.
+After the search engine itself was up and running we needed to create a front-end to portray the results to. This we acquired using Django, a web-application framework that is designed to make creating your own website a lot more easy. Using Django we set up a server which could return the query provided by the user to our python files, so that we could actually perform the search task.
 
 #### 3. Why we implemented it in this particular way
+We used elastic search partially because it was required. However, whilst using Elastic search we realized that it is in fact a very powerfull tool. Though getting a hang of how to programme with it posed us a challenge, it ended up being a rather handy tool.
+We chose to use Django because it was recommended to us by the TA. We found guideline steps on how to create a search engine using Django and managed to get it up and running with relatively few problems, these guideline steps were another reason to chose Django, since it would help to speed up the programming process.
 
 
 #### 4. Evaluation of the quality of the implementation
