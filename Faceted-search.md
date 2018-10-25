@@ -8,7 +8,17 @@
 Provide Faceted Search next to the traditional list of results. For the "Reuters" collection, use the Category information as facet values.
 
 #### 2. How we implemented this part of the assignment
+We decided that we'd allow faceted searching through our data for 2 distinct categories:
+1. Set a requirement for the creation date of the stack overflow question, either before or after.
+2. Set a requirement for the score the question should have, the score provided would allways be the minimum score for the question.
+We implemented the creation date requirement by adding a date search bar with 2 buttons in front of it. The buttons return either True or False depending on whether they were clicked of not. Whilst the date search bar would return, as expected, a date. This was all done using HTML and CSS (to prettify).
+The score requirement was added using the HTML slidecontainer class. It was also decided to add a live update on the score selected using the slider. The slider was implemented using HTML and CSS (to prettify)
+
+SCHRIJF HIER OVER WAT JE MET DE INFO DOET IN EL_SEARCH!!!!!!!!!!!
 
 #### 3. Why we implemented it in this particular way
+We chose for these specific options because they were within our data, and seemed intuitive to want to add a search requirement for. Since both elements are columns in our CSV file, it was also a faceted search that was achievable within the limited time we had.
+We decided to implement the buttons, the slider and the date search bar using HTML and CSS because that was the template we already used for the initial search bar. HTML and CSS combined had enough possibilities to add these features within it.
+
 
 #### 4. Evaluation of the quality of the implementation
