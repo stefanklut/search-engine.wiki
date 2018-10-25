@@ -10,8 +10,8 @@ The presentation slides can be found here:
 
 This wiki will contain a page for all of the 6 requirements set for this assignment:
 
-|  Number  |  Definition  |  Link  |
-|  -------------  |  -------------  | -------------  |
+|  Number  |  Definition  |
+|  -------------  |  -------------  |
 |  1  |  ['simple' search](https://github.com/stefanklut/search-engine/wiki/'Simple'-search)|
 |  2  |  [Advanced search](https://github.com/stefanklut/search-engine/wiki/Advanced-search)|
 |  3  |  [Word Cloud](https://github.com/stefanklut/search-engine/wiki/Word-Cloud)|
