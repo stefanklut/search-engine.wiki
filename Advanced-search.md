@@ -5,6 +5,7 @@
 4. Evaluation of the quality of the implementation
 
 #### 1. The description of the requirement we were given
+Advanced search. Let a user be able to search in several fields, also in several fields simulteanously. Queries like "return articles with a title about XXX and which are about YYY in the period ZZZ" should be possible.
 
 #### 2. How we implemented this part of the assignment
 
