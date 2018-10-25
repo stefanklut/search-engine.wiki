@@ -13,8 +13,8 @@ This wiki will contain a page for all of the 6 requirements set for this assignm
 |  Number  |  Definition  |  Link  |
 |  -------------  |  -------------  | -------------  |
 |  1  |  'simple' search  |  https://github.com/stefanklut/search-engine/wiki/'Simple'-search  |
-|  2  |  Advanced search  |  ????  |
-|  3  |  Word Cloud  |  ????  |
-|  4  |  Timeline  |  ????  |
-|  5  |  Faceted search  |  ????  |
-|  6  |  Evaluation  |  ????  |
+|  2  |  Advanced search  |  https://github.com/stefanklut/search-engine/wiki/Advanced-search  |
+|  3  |  Word Cloud  |  https://github.com/stefanklut/search-engine/wiki/Word-Cloud  |
+|  4  |  Timeline  |  https://github.com/stefanklut/search-engine/wiki/Timeline  |
+|  5  |  Faceted search  |  https://github.com/stefanklut/search-engine/wiki/Faceted-search  |
+|  6  |  Evaluation  |  https://github.com/stefanklut/search-engine/wiki/Evaluation  |
