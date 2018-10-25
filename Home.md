@@ -1,0 +1,20 @@
+Welcome to the search-engine wiki!
+
+This project was executed by:
+- Stefan Klut: 11331720
+- Alex Ketelaars: 11306343
+- Dries Fransen: 11041250
+- Meike Kombrink: 11306998
+
+The presentation slides can be found here:
+
+This wiki will contain a page for all of the 6 requirements set for this assignment:
+
+|  Number  |  Definition  |  Link  |
+|  -------------  |  -------------  | -------------  |
+|  1  |  'simple' search  |  ????  |
+|  2  |  Advanced search  |  ????  |
+|  3  |  Word Cloud  |  ????  |
+|  4  |  Timeline  |  ????  |
+|  5  |  Faceted search  |  ????  |
+|  6  |  Evaluation  |  ????  |
