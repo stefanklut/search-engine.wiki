@@ -12,7 +12,7 @@ This wiki will contain a page for all of the 6 requirements set for this assignm
 
 |  Number  |  Definition  |  Link  |
 |  -------------  |  -------------  | -------------  |
-|  1  |  'simple' search  |  ????  |
+|  1  |  'simple' search  |  https://github.com/stefanklut/search-engine/wiki/'Simple'-search  |
 |  2  |  Advanced search  |  ????  |
 |  3  |  Word Cloud  |  ????  |
 |  4  |  Timeline  |  ????  |
