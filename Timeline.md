@@ -1,3 +1,6 @@
+#### Where one can find the implementation
+[Timeline](https://github.com/stefanklut/search-engine/blob/master/search/el_search.py) lines: 51-78
+
 #### This page will contain:
 1. The description of the requirement we were given
 2. How we implemented this part of the assignment
