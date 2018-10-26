@@ -19,3 +19,4 @@ We implemented a unique syntax because this implementation would cope very well 
 #### 4. Examples of what works, and what does not work (very well).
 The advanced queries work very well, however they only search by using the MUST or MUST_NOT operations in ElasticSearch. This implementation cannot search for multiple words at the same time, if you want to do this you would have to ask for instance: "? title=bayes title=theorem".
 #### 5. Evaluation of the quality of the implementation
+Implementing advanced search was a fairly simple task with our implementation of simple search. If deadlines were not a factor we would have liked to add a couple of things. We would have liked the possibility to use the OR operator, a way so that you could give a list of words to a pair in stead of multiple pairs for the same key. Overall we are happy with how well the advanced search performs and how consistently well it performs.
