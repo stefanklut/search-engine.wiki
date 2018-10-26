@@ -9,6 +9,9 @@
 Advanced search. Let a user be able to search in several fields, also in several fields simulteanously. Queries like "return articles with a title about XXX and which are about YYY in the period ZZZ" should be possible.
 
 #### 2. How we implemented this part of the assignment
+We used our own query manipulation syntax which can be used as follows:
+* dfsasd
+* adskfjkalsd
 
 #### 3. Why we implemented it in this particular way
 
