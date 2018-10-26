@@ -17,5 +17,5 @@ We used elastic search partially because it was required. However, whilst using 
 We chose to use Django because it was recommended to us by the TA. We found guideline steps on how to create a search engine using Django and managed to get it up and running with relatively few problems, these guideline steps were another reason to chose Django, since it would help to speed up the programming process.
 
 #### 4. Examples of what works, and what does not work (very well).
-
+Simple query's (short and clear) work very well, however when we add noise to the query, the search engine becomes gradually worse. Also words that occur in a lot of questions may cause some trouble, for instance: "List" or "Random".
 #### 5. Evaluation of the quality of the implementation
