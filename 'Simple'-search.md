@@ -19,3 +19,4 @@ We chose to use Django because it was recommended to us by the TA. We found guid
 #### 4. Examples of what works, and what does not work (very well).
 Simple query's (short and clear) work very well, however when we add noise to the query, the search engine becomes gradually worse. Also words that occur in a lot of questions may cause some trouble, for instance: "List" or "Random".
 #### 5. Evaluation of the quality of the implementation
+In the beginning we had a lot of trouble with coping with the ElasticSearch syntax. This work and research did not feel very rewarding. Once we finally understood after many hours of trial and error, we managed to pace up significantly and quite easily deliver a good simple engine. Working with a local webpage was quite stressful considering our lack of experience.
