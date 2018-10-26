@@ -1,3 +1,6 @@
+#### Where one can find the implementation
+[evaluation](https://github.com/stefanklut/search-engine/blob/master/search/evaluation.py) lines: all
+
 #### This page will contain:
 1. The description of the requirement we were given
 2. What were the guidelines for the judges
