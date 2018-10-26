@@ -14,8 +14,7 @@ We decided that we'd allow faceted searching through our data for 2 distinct cat
 2. Set a requirement for the score the question should have, the score provided would allways be the minimum score for the question.
 We implemented the creation date requirement by adding a date search bar with 2 buttons in front of it. The buttons return either True or False depending on whether they were clicked of not. Whilst the date search bar would return, as expected, a date. This was all done using HTML and CSS (to prettify).
 The score requirement was added using the HTML slidecontainer class. It was also decided to add a live update on the score selected using the slider. The slider was implemented using HTML and CSS (to prettify)
-
-SCHRIJF HIER OVER WAT JE MET DE INFO DOET IN EL_SEARCH!!!!!!!!!!!
+3. With ElasticSearch we used the range function to add filters to the search query using the "gte" or "lte" functions. The results will thereby be filtered to correspond to the period before or the period after a certain date.
 
 #### 3. Why we implemented it in this particular way
 We chose for these specific options because they were within our data, and seemed intuitive to want to add a search requirement for. Since both elements are columns in our CSV file, it was also a faceted search that was achievable within the limited time we had.
