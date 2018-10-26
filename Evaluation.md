@@ -27,6 +27,11 @@ It is far more interesting to have difficult queries (both for the search engine
 Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.
 
 #### 2. What were the guidelines for the judges
+When there is doubt, do not count the hit as relevant.
+When the hit has a solution to the problem but it is not applicable, do not count the hit as relevant.
+When the hit uses outdated software, do not count the hit as relevant.
+When the hit was written in incomprehensible english, do not count the hit as relevant.
+In all other cases, count the hit as relevant.
 
 #### 3. The queries with descriptions that we used
 |Number|Query|Description|
