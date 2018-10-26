@@ -1,3 +1,8 @@
+#### Where one can find the implementation
+[Faceted search back end](https://github.com/stefanklut/search-engine/blob/master/search/el_search.py) lines: 31-38
+
+[Faceted search front end](https://github.com/stefanklut/search-engine/blob/master/search/search/templates/search.html) lines: 144-168
+
 #### This page will contain:
 1. The description of the requirement we were given
 2. How we implemented this part of the assignment
