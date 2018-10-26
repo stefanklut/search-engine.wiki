@@ -35,6 +35,6 @@ Change the ranking of your system, compute the average precision at 10 using you
 |2|compute mean vector| How can someone compute the mean of a vector in R?|
 |3|error in eval| What does the error message 'error in eval' mean and how to solve it?|
 |4|read csv| How can I read and use the information stored in a csv file using R?|
-|5|sorted list| How to sort a list in R?|
+|5|How to sort a list in R| How to sort a list in R?|
 
 #### 4. Reported precision and recall
