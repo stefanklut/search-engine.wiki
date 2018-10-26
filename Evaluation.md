@@ -32,7 +32,7 @@ Change the ranking of your system, compute the average precision at 10 using you
 |Number|Query|Description|
 |------|-----|-----------|
 |1|coloured lines|How to plot different lines of a graph in different colours|
-|2|Generate error message| How to generate once own error message, which clearly instructs the user what is going wrong|
+|2|generate error message| How to generate once own error message, which clearly instructs the user what is going wrong|
 |3|error in eval| What does the error message 'error in eval' mean and how to solve it|
 |4|read csv| How can I read and use the information stored in a csv file using R|
 |5|descending list| How to sort a list in descending order, without a for loop|
