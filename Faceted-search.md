@@ -21,5 +21,7 @@ We chose for these specific options because they were within our data, and seeme
 We decided to implement the buttons, the slider and the date search bar using HTML and CSS because that was the template we already used for the initial search bar. HTML and CSS combined had enough possibilities to add these features within it.
 
 #### 4. Examples of what works, and what does not work (very well).
+The options of before and after always work, and work well. Our implementation does not use a radio button in HTML and therefore, both buttons can be pressed at the same time. Our implementation follows logically, that when both buttons are pressed simultaneously no results are being filtered and the original search results are given.
 
 #### 5. Evaluation of the quality of the implementation
+We are very satisfied with how our faceted search ended up. We're happy that it not only works well, but also looks well. The work with HTML and CSS did take a lot of time, however we believe that this time was well spend considering the final product.
