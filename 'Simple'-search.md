@@ -1,5 +1,9 @@
 #### Where to find the implementation
+[The back end part](https://github.com/stefanklut/search-engine/blob/master/search/el_search.py) lines: 82-169
 
+[The front end part, HTML code](https://github.com/stefanklut/search-engine/blob/master/search/search/templates/search.html) lines: all
+
+[The front end part, Python code](https://github.com/stefanklut/search-engine/blob/master/search/search_engine/views.py) lines: all
 
 #### This page will contain:
 1. The description of the requirement we were given
