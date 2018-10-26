@@ -43,6 +43,6 @@ Change the ranking of your system, compute the average precision at 10 using you
 |5|How to create a vector with random values| How can I create a vector with random values in R?|
 
 #### 4. Reported precision and recall
-Cohens kappa: 0.7940691927512356 \n
+Cohens kappa: 0.7940691927512356 <br>
 Average precision: 0.59
 ![Plot](https://github.com/stefanklut/search-engine/blob/master/Figure_1.jpeg?raw=true)
