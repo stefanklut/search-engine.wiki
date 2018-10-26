@@ -10,8 +10,8 @@ Advanced search. Let a user be able to search in several fields, also in several
 
 #### 2. How we implemented this part of the assignment
 We used our own query manipulation syntax which can be used as follows:
-* dfsasd
-* adskfjkalsd
+* Initialize the advanced query with a "! ", exclamation mark plus a white space.
+* After this initialization, use <negation><key>=<word or year> pairs. We implemented three keys. "title", "body" and "year". The key decides in what part of the document the "word" must occur. A negation "!" can be added to say that a word must not occur in a specific way. When using the "year" key, you must enter a year in format YYYY. You are allowed to use multiple pairs as long as they are divided by whitespace.
 
 #### 3. Why we implemented it in this particular way
 
