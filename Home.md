@@ -6,7 +6,7 @@ This project was executed by:
 - Dries Fransen: 11041250
 - Meike Kombrink: 11306998
 
-The presentation slides can be found here:
+The presentation slides can be found here: https://docs.google.com/presentation/d/11pjJSbCsb-aGRORTehUWFvcdB29LQUSEnxvr93EanM0/edit?usp=sharing
 
 This wiki will contain a page for all of the 6 requirements set for this assignment:
 
