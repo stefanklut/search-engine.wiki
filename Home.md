@@ -20,6 +20,6 @@ This wiki will contain a page for all of the 6 requirements set for this assignm
 |  6  |  [Evaluation](https://github.com/stefanklut/search-engine/wiki/Evaluation)|
 
 #### Instructions for running the search engine:
-to set us elastic search: WAT MENSEN FINAL MOETEN DOEN OM DIE SHIT TE FIXEN'
+To set up elastic search: WAT MENSEN FINAL MOETEN DOEN OM DIE SHIT TE FIXEN'
 
-To set us the server: python manage.py runserver 8080
+To set up the server: python manage.py runserver 8080
