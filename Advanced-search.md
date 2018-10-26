@@ -17,5 +17,5 @@ We used our own query manipulation syntax which can be used as follows:
 #### 3. Why we implemented it in this particular way
 We implemented a unique syntax because this implementation would cope very well with the ElasticSearch implementation we used. Due to time constraints we decided that we were only going to implement the AND operator and use white space to implement this operator.
 #### 4. Examples of what works, and what does not work (very well).
-The advanced queries work very well, however they only search by using the MUST or MUST_NOT operations in ElasticSearch.
+The advanced queries work very well, however they only search by using the MUST or MUST_NOT operations in ElasticSearch. This implementation cannot search for multiple words at the same time, if you want to do this you would have to ask for instance: "? title=bayes title=theorem".
 #### 5. Evaluation of the quality of the implementation
